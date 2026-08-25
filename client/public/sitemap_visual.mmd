@@ -1,0 +1,53 @@
+graph TD
+    %% Styling Definitions
+    classDef main fill:#050505,stroke:#10b981,stroke-width:2px,color:#fff;
+    classDef section fill:#0a0a0a,stroke:#3b82f6,stroke-width:1.5px,color:#fff;
+    classDef service fill:#111,stroke:#ffffff,stroke-width:1px,color:#e5e7eb,stroke-dasharray: 5 5;
+    classDef tech fill:#050505,stroke:#f59e0b,stroke-width:1px,color:#fbbf24;
+
+    %% Main Site Root
+    Home["PICHARDOMARKETING.COM (Main Engine Root)"]:::main
+
+    %% Primary Sections
+    Solutions["#solutions (AI Systems Installation)"]:::section
+    Vault["#vault (The Pichardo AI Vault)"]:::section
+    Work["#work (Selected System Deployments)"]:::section
+    About["#about (Founder & Core Philosophy)"]:::section
+    Contact["#contact (Neural Dispatch & Consultation)"]:::section
+
+    Home --> Solutions
+    Home --> Vault
+    Home --> Work
+    Home --> About
+    Home --> Contact
+
+    %% Services Sub-Sitemap
+    Solutions --> CustomAI["Custom AI Solutions"]:::service
+    Solutions --> WorkflowAuto["Workflow Automation"]:::service
+    Solutions --> LeadSystems["Intelligent Lead Systems"]:::service
+    Solutions --> MobileMarketing["Mobile Marketing Solutions"]:::service
+    Solutions --> WebDesign["Website Design & Content"]:::service
+    Solutions --> SocialBranding["Social Media Branding"]:::service
+
+    %% Service Details & Tech Stack
+    CustomAI --> Tech1["Bespoke AI Software Systems"]:::tech
+    WorkflowAuto --> Tech2["CRM, Social, DB Integration (Make.com, ManyChat)"]:::tech
+    LeadSystems --> Tech3["Autonomous Conversational Qualification Bots"]:::tech
+    MobileMarketing --> Tech4["Automated SMS & Localized Geo-Advertising Sequences"]:::tech
+    WebDesign --> Tech5["High-Conversion Local SEO Optimized Responsive Websites"]:::tech
+    SocialBranding --> Tech6["Interactive Organic Authority & Conversion Assets"]:::tech
+
+    %% AI Vault Sub-Sitemap
+    Vault --> Blueprints["Free Open-Source Blueprints"]:::service
+    Blueprints --> Prompting1["Write Like a Human, Not a Robot (Voice Cloner Prompt)"]:::tech
+    Blueprints --> Prompting2["The God Mode Prompt Framework (Expert Strategic Reasoning)"]:::tech
+    Blueprints --> Automation1["Interactive Story Sequence Builder (ManyChat + Make.com)"]:::tech
+    Blueprints --> Prompting3["Learn Any Skill in 3 Simple Steps (Interactive Syllabus Tutor)"]:::tech
+
+    %% Selected Work Case Studies
+    Work --> Case1["AI Powered Customer Engine (240% Conversion Boost)"]:::service
+    Work --> Case2["Custom Responsive Web Design & Mobile Protocol"]:::service
+
+    %% Contact Flows
+    Contact --> AuditForm["Operational Profile Form (Free AI Audit Request)"]:::service
+    Contact --> SupportBot["Interactive Support Bot (Neural Chat Consultation)"]:::service

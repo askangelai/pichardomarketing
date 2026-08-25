@@ -1,0 +1,5 @@
+- [x] Confirm current project files and preview service are available.
+- [x] Diagnose why the public custom domains are unavailable.
+- [ ] Restore or provide the required custom-domain configuration path.
+- [x] Remove all remaining physical-address and unsupported Fort Lauderdale location assertions.
+- [ ] Verify the live preview and document the site’s services structure.
